@@ -1,11 +1,9 @@
-### Navigation
 * **[Home](Home)**
-* **[Architecture](1-Architecture)**
-* **[Roadmap](2-Roadmap)**
-* **[Developer Setup](Developer-Setup)**
-
----
-### External Links
-* [GitHub Repository](https://github.com/Bosaj/prophets-family-tree)
-* [Issue Tracker](https://github.com/Bosaj/prophets-family-tree/issues)
-* [Releases](https://github.com/Bosaj/prophets-family-tree/releases)
+* **System Design**
+  * [1. Architecture & Design](1-Architecture)
+  * [2. Roadmap & Milestones](2-Roadmap)
+* **Domain Knowledge**
+  * [3. Kinship & Household Model](3-Kinship-and-Lineage)
+  * [4. Dual Timeline & Chronology](4-Dual-Timeline)
+* **Development**
+  * [Developer Setup](Developer-Setup)
